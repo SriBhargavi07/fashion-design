@@ -1,0 +1,59 @@
+{
+  "fashion": [
+    {
+      "id": 1,
+      "name": "Designer Saree",
+      "category": "Traditional Wear",
+      "description": "Elegant silk saree with beautiful embroidery, suitable for weddings and festivals.",
+      "price": "₹3,999",
+      "button": "View Details",
+      "image": "https://desilukfashion.com//product/20240913/1726209737-1131460715.png?v=1"
+    },
+    {
+  "id": 2,
+  "name": "Bridal Lehenga",
+  "category": "Bridal Collection",
+  "description": "Heavy embroidered lehenga with matching blouse and dupatta for special occasions.",
+  "price": "₹12,999",
+  "button": "Shop Now",
+  "image": "https://www.mohifashion.com/cdn/shop/files/BB216667Final.jpg?v=1707828045&width=1100"
+},
+
+    {
+  "id": 3,
+  "name": "Anarkali Suit",
+  "category": "Ethnic Wear",
+  "description": "Floor-length Anarkali suit with intricate embroidery for festive celebrations.",
+  "price": "₹2,499",
+  "button": "View Details",
+  "image": "https://idaho-o.com/cdn/shop/files/IMG_3081_ed01dba7-b2bc-4795-8085-6aa1a78ea15e.jpg?v=1763537225&width=990"
+},
+    {
+      "id": 4,
+      "name": "Floral Midi Dress",
+      "category": "Western Wear",
+      "description": "Lightweight floral midi dress, perfect for casual outings and summer fashion.",
+      "price": "₹1,899",
+      "button": "Add to Cart",
+      "image": "https://images.pexels.com/photos/985635/pexels-photo-985635.jpeg"
+    },
+    {
+  "id": 5,
+  "name": "Formal Blazer Set",
+  "category": "Office Wear",
+  "description": "Stylish blazer paired with matching trousers for a professional look.",
+  "price": "₹4,299",
+  "button": "Shop Now",
+  "image": "https://imagescdn.allensolly.com/img/app/product/3/39827518-16463013.jpg?auto=format&w=390"
+},
+    {
+      "id": 6,
+      "name": "Jeans & Stylish Top",
+      "category": "Casual Wear",
+      "description": "Comfortable high-waisted jeans with a trendy printed top for everyday wear.",
+      "price": "₹2,199",
+      "button": "View Details",
+      "image": "https://images.pexels.com/photos/1536619/pexels-photo-1536619.jpeg"
+    }
+  ]
+}
